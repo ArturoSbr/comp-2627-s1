@@ -17,7 +17,7 @@ if CODE_DIR not in sys.path:
 
 # ------------------------------ Dataset Config -------------------------------
 
-DATA_PATH = os.path.join('..', 'data', 'default.csv')
+DATA_PATH = os.path.join('..', 'data', 'credit_default.csv')
 TARGET_COL = 'default'
 FEATURE_COLS = ['student', 'balance', 'income']
 
