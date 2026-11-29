@@ -41,8 +41,9 @@ def logistic_regression(X, y, alpha=0.5, tol=1e-6, max_iter=20_000):
         beta = True
 
         # Stop early when the norm of `gradient` is smaller than `tol`
-        # (hint: `np.linalg.norm()`)
-        if True:
+        # Hint: `np.linalg.norm()` to calculate the norm and compare that
+        # against `tol`.
+        if True:  # Replace this
             break
 
     return beta
