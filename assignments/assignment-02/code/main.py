@@ -7,8 +7,8 @@ import numpy as np
 # Replace each `True` with your NumPy code (hint: use `@` for matrix-vector
 # multiplication and `np.exp()` for the exponential).
 def p_hat(X, beta):
-    z = True
-    probs = True
+    z = X @ beta
+    probs = 1 / (1 + np.exp(-z))
     # Clip probabilities strictly inside (0, 1) so extreme linear scores do not
     # round to exact 0.0 or 1.0 in floating-point arithmetic (which would cause
     # log(0) = -inf / NaN if evaluated in the negative log-likelihood J(beta)).
@@ -21,7 +21,7 @@ def p_hat(X, beta):
 # and `@` performs matrix-vector multiplication).
 def nabla(X, y, probs):
     n = len(y)
-    gradient = True
+    gradient = (1 / n) * X.T @ (probs - y)
     return gradient
 
 
@@ -30,7 +30,7 @@ def nabla(X, y, probs):
 #     beta_new = beta - alpha * gradient
 # Replace `True` with your NumPy code.
 def update(beta, gradient, alpha):
-    beta_new = True
+    beta_new = beta - alpha * gradient
     return beta_new
 
 
@@ -45,18 +45,18 @@ def update(beta, gradient, alpha):
 #    (hint: `np.linalg.norm(gradient) < tol`).
 def logistic_regression(X, y, alpha=0.5, tol=1e-6, max_iter=20_000):
     # Initialize beta as a 1D array of zeros of length p
-    beta = True
+    beta =  beta = np.zeros(X.shape[1])
 
     for _ in range(max_iter):
         # Compute predicted probabilities with p_hat()
-        probs = True
+        probs = p_hat(X, beta)
         # Compute the gradient with nabla()
-        gradient = True
+        gradient = gradient = nabla(X, y, probs)
         # Update beta with update()
-        beta = True
+        beta = update(beta, gradient, alpha)
 
         # Stop early when the gradient norm is smaller than tol
-        if True:
+        if np.linalg.norm(gradient) < tol:
             break
 
     return beta
