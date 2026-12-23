@@ -1,6 +1,7 @@
 # Final Projects
 
 * [Japanese Vocabulary App](https://minnacards.com)
+* [Laboratorio de Inferencia Causal](https://gabrielaorozco.github.io/causal-lab/)
 * [Tennis Match Simulator](https://diegolarrondo2003-gif.github.io/tennis_Simulator/)
 * [Distribuciones en la cancha: explorador de probabilidad con futbol](https://alvaroplz.github.io/stats-distributions/)
 * [Simulador de Impacto del PVB en Pobreza Multidimensional](https://FernandoHerrera0717.github.io/simulador-pvb-pobreza/)
