@@ -1,6 +1,7 @@
 # Final Projects
 
 * [Japanese Vocabulary App](https://minnacards.com)
+* [EconLab Micro - Interactive Microeconomics Learning Platform](https://mauep2025.github.io/econlab-micro/)
 * [Laboratorio de Inferencia Causal](https://gabrielaorozco.github.io/causal-lab/)
 * [Tennis Match Simulator](https://diegolarrondo2003-gif.github.io/tennis_Simulator/)
 * [Distribuciones en la cancha: explorador de probabilidad con futbol](https://alvaroplz.github.io/stats-distributions/)
