@@ -1,6 +1,7 @@
 # Final Projects
 
 * [Japanese Vocabulary App](https://minnacards.com)
+* [Remuestrea: permutación y bootstrap paso a paso](https://brenda-galicia.github.io/resampling/)
 * [Motivos de Mudanza ENVI 2026](https://celsoalan15.github.io/Mudanza_ENVI_2026/)
 * [Game Theory App](https://hiramserra.github.io/equilibrium--game/)
 * [Trippin´ - Interactive Travel Planner](https://mariamurguiac1-design.github.io/Trippin/)
