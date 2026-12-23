@@ -1,6 +1,7 @@
 # Final Projects
 
 * [Japanese Vocabulary App](https://minnacards.com)
+* [¿A quién le alcanza para vivir solo? (ENIGH 2024)](https://marqmarcs.github.io/vivir-solo/)
 * [Econometric Model Selector](https://ramonplfx.github.io/econometric_model_selector/)
 * [CampoRinde](https://jlopezconagro-cmyk.github.io/CampoRinde/)
 - [Pomodoro Planner for Working People](https://jorgeguadarramagamboa.github.io/pomodoro-planner-for-working-people/)
