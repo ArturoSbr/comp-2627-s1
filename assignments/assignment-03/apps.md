@@ -1,6 +1,7 @@
 # Final Projects
 
 * [Japanese Vocabulary App](https://minnacards.com)
+* [Game Theory App](https://hiramserra.github.io/equilibrium--game/)
 * [Trippin´ - Interactive Travel Planner](https://mariamurguiac1-design.github.io/Trippin/)
 * [EconLab Micro - Interactive Microeconomics Learning Platform](https://mauep2025.github.io/econlab-micro/)
 * [Laboratorio de Inferencia Causal](https://gabrielaorozco.github.io/causal-lab/)
